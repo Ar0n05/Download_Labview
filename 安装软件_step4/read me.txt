@@ -1,0 +1,36 @@
+myRIO 驱动安装与版本检查
+=======================
+
+一、检查电脑端软件
+
+1. 打开 NI Package Manager（绿色图标）。
+2. 切换到“已安装”页面，参考“软件安装界面1.png”检查以下组件：
+   - LabVIEW 2019
+   - LabVIEW Real-Time Module
+   - LabVIEW myRIO Toolkit
+   - NI-RIO 驱动
+3. 如缺少组件，切换到“浏览产品”页面，参考“软件安装界面2.png”搜索并安装对应产品。
+4. 安装时优先选择与 LabVIEW 2019 兼容的版本。安装完成后按提示重新启动电脑。
+
+二、检查 myRIO 设备端软件
+
+1. 将 myRIO 连接到电脑，并确认设备已正常启动。
+2. 打开 NI Measurement & Automation Explorer（NI MAX，黄色图标）。
+3. 在左侧展开“远程系统”，找到对应的 NI myRIO-1900，界面可参考“软件安装界面3.png”。
+4. 展开设备的“软件”项，检查设备端软件是否与电脑上的 LabVIEW、Real-Time Module 和 NI-RIO 版本兼容。
+
+三、版本不匹配时
+
+如果设备端版本与电脑端不兼容，可能导致项目无法打开、连接或部署。建议：
+
+1. 先记录 myRIO 当前安装的软件及版本。
+2. 备份设备中的重要程序和配置。
+3. 在 NI MAX 中选择 myRIO 的“软件”，按照向导添加或删除软件。
+4. 安装与电脑端 LabVIEW 2019 环境兼容的设备软件。
+5. 完成后重启 myRIO，并重新检查连接和部署功能。
+
+注意：
+
+- 不要在未确认版本和备份数据前直接卸载设备端软件。
+- 如果 NI MAX 中看不到 myRIO，请检查 USB/网络连接、防火墙设置及 NI-RIO 驱动。
+- 产品名称可能因 NI Package Manager 版本不同而略有差异，可使用关键词“NI-RIO”“Real-Time”或“myRIO”搜索。

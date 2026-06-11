@@ -1,0 +1,50 @@
+LabVIEW 及相关组件说明
+========================
+
+当前文件夹包含：
+
+3.ni-labview-2019-myrio-toolkit-x86_7.0.0_offline.iso
+用途：为 LabVIEW 2019 安装 myRIO 工具包及相关支持。
+
+安装方法：
+
+1. 右键 ISO 文件，选择“装载”。
+2. 打开装载后的虚拟光驱，运行安装程序。
+3. 按照安装向导完成安装，并确保勾选 LabVIEW 2019 支持。
+4. 安装完成后重新启动电脑。
+
+常见 NI 安装包用途：
+
+1. ni-labview-2019-x86-zh-cn_19.1.0_offline
+   LabVIEW 2019 SP1 中文版。
+
+2. ni-labview-2019-rt-module-x86_19.0.1_offline
+   LabVIEW Real-Time Module（实时模块）。
+
+3. ni-labview-2019-myrio-toolkit-x86_7.0.0_offline
+   LabVIEW myRIO Toolkit（myRIO 工具包）。
+
+4. ni-daqmx_20.1.0_offline
+   NI-DAQmx 驱动，供 NI 数据采集设备使用。
+
+5. ni-elvismx_19.0.0_offline
+   NI ELVISmx 驱动，供 NI ELVIS 和部分 myDAQ 功能使用。
+
+6. lv2019SP1full-linux-mac
+   LabVIEW 2019 SP1 的 Linux/macOS 安装包。
+
+7. lv2020SP1full-linux-mac
+   LabVIEW 2020 SP1 的 Linux/macOS 安装包。
+
+8. ni-labview-2019-cdsim-module-x86_19.0.0_offline
+   LabVIEW Control Design and Simulation Module（控制设计与仿真模块）。
+
+9. ni-sv-toolkit-2019-x86_19.0.1_offline
+   LabVIEW Sound and Vibration Toolkit（声音与振动工具包）。
+
+注意：
+
+- 上述列表用于说明不同安装包的用途，不代表所有文件都在当前目录中。
+- 建议优先安装 LabVIEW 本体，再安装实时模块、myRIO 工具包及设备驱动。
+- 各模块版本应与 LabVIEW 2019 兼容。
+

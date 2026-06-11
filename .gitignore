@@ -1,0 +1,9 @@
+# NI installation media is too large for GitHub and may be redistribution-restricted.
+*.iso
+
+# Do not publish third-party license activation executables.
+NILicense2013.exe
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
